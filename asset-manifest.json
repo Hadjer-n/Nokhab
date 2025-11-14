@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Nokhab/static/css/main.478827d1.css",
+    "main.js": "/Nokhab/static/js/main.f7c053ec.js",
+    "static/media/LLM&chips.png": "/Nokhab/static/media/LLM&chips.1bcf52b8e15523505e88.png",
+    "static/media/Ch.jpg": "/Nokhab/static/media/Ch.d2fdfe848a886d73080f.jpg",
+    "static/media/SC.jpg": "/Nokhab/static/media/SC.8c9bf5eebe85fb8adb4d.jpg",
+    "static/media/toqeer.jpg": "/Nokhab/static/media/toqeer.ffbdeba4c05730c1d441.jpg",
+    "static/media/ADS-removebg-preview.png": "/Nokhab/static/media/ADS-removebg-preview.f901ae571b2885da33b3.png",
+    "static/media/SDU-removebg-preview.png": "/Nokhab/static/media/SDU-removebg-preview.c839115916c68b9aff38.png",
+    "static/media/Muhammad.jpg": "/Nokhab/static/media/Muhammad.eb11ce6ae73223499214.jpg",
+    "index.html": "/Nokhab/index.html",
+    "main.478827d1.css.map": "/Nokhab/static/css/main.478827d1.css.map",
+    "main.f7c053ec.js.map": "/Nokhab/static/js/main.f7c053ec.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.478827d1.css",
+    "static/js/main.f7c053ec.js"
+  ]
+}
